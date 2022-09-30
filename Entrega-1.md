@@ -20,4 +20,4 @@
 * El sistema **le muestra a al usuario** en todo momento el **numero de frame actual** _(nuevo)_ 
 * El sistema **le muestra a al usuario** en todo momento una línea vertical en la linea de tiempo indicando cual es el **cuadro actual** _(nuevo)_
 
-_**(1)**_ - Se crea caso de uso "Reproducir animación" y se mueve la linea indicada (anteriormente se encontraba en "Realizar animación cuadro por cuadro)
+_**(1)**_ - En la entrega pasada se encontraba en "Realizar animación cuadro a cuadro". Para esta entrega fue movido al nuevo caso de uso "Reproducir animación"
