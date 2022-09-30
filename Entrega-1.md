@@ -5,12 +5,18 @@
 * El usuario puede **seleccionar** dibujos con una **herramienta de selección**
 * El usuario puede **borrar** un dibujo seleccionado precionando la **tecla delete**
 * El usuario puede **borrar** parte de un dibujo utilizando la herramienta **goma** _(nuevo)_
+* El usuario puede cambiar los **estilos del lapiz** (grosor, color, suavizado) _(nuevo)_
+* El usuario puede cambiar el **grosor de la goma de borrar** _(nuevo)_
+
 
 ### Realizar animación cuadro a cuadro
 * El usuario puede **crear** nuevos **cuadros** para dibujar
 * El usuario puede activar la funcionalidad **onion skins** para tener de referencia dibujos previos y posteriores _(nuevo)_
-* El usuario puede **ocultar una capa** _(nuevo)_
-* El usuario puede **cambiarle el nombre a una capa** _(nuevo)_
+* El usuario puede **ocultar** una **capa** _(nuevo)_
+* El usuario puede **cambiarle el nombre** a una **capa** _(nuevo)_
+* El usuario puede **borrar** un **cuadro** de la linea de tiempo
+* El usuario puede **crear** una nueva **capa de dibujo**
+
 
 ### Reproducir animación
 * El usuario puede **reproducir** la **secuencia** de cuadros dibujados _**(1)**_
