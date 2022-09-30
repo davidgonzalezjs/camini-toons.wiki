@@ -6,7 +6,7 @@
 * El usuario puede **borrar** un dibujo seleccionado precionando la **tecla delete**
 * El usuario puede **borrar** parte de un dibujo utilizando la herramienta **goma** _(nuevo)_
 * El usuario puede cambiar los **estilos del lapiz** (grosor, color, suavizado) _(nuevo)_
-* El usuario puede cambiar el **grosor de la goma de borrar** _(nuevo)_
+* El usuario puede cambiar el **grosor** de la **goma de borrar** _(nuevo)_
 
 
 ### Realizar animación cuadro a cuadro
