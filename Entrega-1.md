@@ -13,10 +13,11 @@
 * El usuario puede **cambiarle el nombre a una capa** _(nuevo)_
 
 ### Reproducir animación
-* El usuario puede **reproducir** la **secuencia** de cuadros dibujados
+* El usuario puede **reproducir** la **secuencia** de cuadros dibujados *1
 * El usuario puede **cambiar frame-rate** al que se reproduce una animación _(nuevo)_
 * El usuario puede **reproducir animacion** en **modo loop** _(nuevo)_
 * El usuario puede **detener animacion** _(nuevo)_
 * El sistema **le muestra a al usuario** en todo momento el **numero de frame actual** _(nuevo)_ 
 * El sistema **le muestra a al usuario** en todo momento una línea vertical en la linea de tiempo indicando cual es el **cuadro actual** _(nuevo)_
- 
+
+*1 - Se crea caso de uso "Reproducir animación" y se mueve la linea indicada (anteriormente se encontraba en "Realizar animación cuadro por cuadro)
