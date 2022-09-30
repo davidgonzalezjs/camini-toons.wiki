@@ -15,7 +15,7 @@
 * El usuario puede **cambiar** la **opacidad** de los **onion skins**
 * El usuario puede **ocultar** una **capa**
 * El usuario puede **cambiarle el nombre** a una **capa**
-* El usuario puede **borrar** un **cuadro** de la linea de tiempo
+* El usuario puede **borrar** un **cuadro** de la linea de tiempo con una opción de un menú contextual
 * El usuario puede **crear** una nueva **capa de dibujo**
 
 
@@ -45,7 +45,7 @@
 * El usuario puede **cambiar** la **opacidad** de los **onion skins** _(nuevo)_
 * El usuario puede **ocultar** una **capa** _(nuevo)_
 * El usuario puede **cambiarle el nombre** a una **capa** _(nuevo)_
-* El usuario puede **borrar** un **cuadro** de la linea de tiempo _(nuevo)_
+* El usuario puede **borrar** un **cuadro** de la linea de tiempo  con una opción de un menú contextual _(nuevo)_
 * El usuario puede **crear** una nueva **capa de dibujo** _(nuevo)_
 
 
