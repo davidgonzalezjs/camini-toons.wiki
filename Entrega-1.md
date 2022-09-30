@@ -1,5 +1,7 @@
 ## Casos de uso
 
+![Casos de uso - entrega 1](https://user-images.githubusercontent.com/31224430/193177666-b5c47a9d-23d8-4d84-ba62-51c9affd893e.png)
+
 ### Dibujar
 * El usuario puede **dibujar** sobre el lienzo utilizando la **herramienta lapiz**
 * El usuario puede **seleccionar** dibujos con una **herramienta de selección**
@@ -14,8 +16,8 @@
 * El usuario puede activar la funcionalidad **onion skins** para tener de referencia dibujos previos y posteriores _(nuevo)_
 * El usuario puede **ocultar** una **capa** _(nuevo)_
 * El usuario puede **cambiarle el nombre** a una **capa** _(nuevo)_
-* El usuario puede **borrar** un **cuadro** de la linea de tiempo
-* El usuario puede **crear** una nueva **capa de dibujo**
+* El usuario puede **borrar** un **cuadro** de la linea de tiempo _(nuevo)_
+* El usuario puede **crear** una nueva **capa de dibujo** _(nuevo)_
 
 
 ### Reproducir animación
