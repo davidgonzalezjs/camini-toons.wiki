@@ -14,6 +14,7 @@
 ### Realizar animación cuadro a cuadro
 * El usuario puede **crear** nuevos **cuadros** para dibujar
 * El usuario puede activar la funcionalidad **onion skins** para tener de referencia dibujos previos y posteriores _(nuevo)_
+* El usuario puede cambiar la cantidad de frames previos y posteriores que son mostrados al activar los onion skins _(nuevo)_
 * El usuario puede **ocultar** una **capa** _(nuevo)_
 * El usuario puede **cambiarle el nombre** a una **capa** _(nuevo)_
 * El usuario puede **borrar** un **cuadro** de la linea de tiempo _(nuevo)_
