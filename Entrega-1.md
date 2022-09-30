@@ -8,9 +8,15 @@
 
 ### Realizar animación cuadro a cuadro
 * El usuario puede **crear** nuevos **cuadros** para dibujar
+* El usuario puede activar la funcionalidad **onion skins** para tener de referencia dibujos previos y posteriores _(nuevo)_
+* El usuario puede **ocultar una capa** _(nuevo)_
+* El usuario puede **cambiarle el nombre a una capa** _(nuevo)_
 
 ### Reproducir animación
 * El usuario puede **reproducir** la **secuencia** de cuadros dibujados
 * El usuario puede **cambiar frame-rate** al que se reproduce una animación _(nuevo)_
 * El usuario puede **reproducir animacion** en **modo loop** _(nuevo)_
 * El usuario puede **detener animacion** _(nuevo)_
+* El sistema **le muestra a al usuario** en todo momento el **numero de frame actual** _(nuevo)_ 
+* El sistema **le muestra a al usuario** en todo momento una línea vertical en la linea de tiempo indicando cual es el **cuadro actual** _(nuevo)_
+ 
