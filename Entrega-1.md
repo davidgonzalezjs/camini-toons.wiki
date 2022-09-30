@@ -1,8 +1,8 @@
-## Casos de uso
+# Casos de uso
 
 ![Casos de uso - entrega 1](https://user-images.githubusercontent.com/31224430/193177666-b5c47a9d-23d8-4d84-ba62-51c9affd893e.png)
 
-## Nuevas funcionalidades
+# Nuevas funcionalidades
 ### Dibujar
 * El usuario puede **borrar** parte de un dibujo utilizando la herramienta **goma**
 * El usuario puede cambiar los **estilos del lapiz** (grosor, color, suavizado)
@@ -26,7 +26,7 @@
 * El sistema **le muestra a al usuario** en todo momento el **numero de frame actual** 
 * El sistema **le muestra a al usuario** en todo momento una línea vertical en la linea de tiempo indicando cual es el **cuadro actual**
 
-## Lista completa de funcionalidades
+# Lista completa de funcionalidades
 
 ### Dibujar
 * El usuario puede **dibujar** sobre el lienzo utilizando la **herramienta lapiz**
