@@ -27,8 +27,7 @@
 1. El **Clock** notifica a la instancia de **CaminiToons** el paso del tiempo equivalente a un cuadro
 2. **CaminiToons** se lo comunica a la animación
 3. El **AnimationDocument** delega en su _estado_ actual (**PlayingAnimationState**) la decisión de que hacer.
-4. El **PlayingAnimationState** le indica a la animación que debe prepararse para un nuevo cuadro de animación
-5. El **AnimationDocument** prepara el cuadro para que el objeto de la libreria **PaperJS** lo pueda dibujar
-6. El nuevo cuadro es dibujado en el **canvas de HTML**
+4. El **PlayingAnimationState** le indica a la animación que debe avanzar al siguiente cuadro de animación
+5. Se repiten los pasos 4 a 9 indicados anteriormente para los proximos cuadros
 
 ![Entrega 2 - Diagrama de arquitectura 3](https://user-images.githubusercontent.com/31224430/193383851-0ec16e08-7c01-4a73-bb07-1b531831cc5a.png)
