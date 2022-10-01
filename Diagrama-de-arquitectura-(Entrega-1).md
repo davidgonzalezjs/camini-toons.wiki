@@ -13,7 +13,13 @@
 1. El usuario presiona un **botón para iniciar la reproducción**, lo que dispara un envio de mensaje a la instancia de **CaminiToons** con tal fin
 2. **CaminiToons** le indica a la animación que debe comenzar a reproducirse
 3. La instancia de **AnimationDocument** se prepara para comenzar y se pone en modo reproducción cambiando su estado por un **PlayingAnimationState**
-
+4. La **AnimationDocument** le envia el mensaje **showFrame** a todas sus capas (**AnimationLayer**) pidiendoles que muestren el frame 1.
+5. Cada capa le envia el mensaje **hide** a su frame actual (**Frame**)
+6. El frame tiene una instancia de un objeto de **PaperJS** representando un dibujo, al cual se encargara de prepararlo para que se oculte.
+7. Luego, cada capa le envia el mensaje **show** a su primer frame.
+8. El primer frame se encarga de preparar su dibujo de **PaperJS** para ser mostrado
+9. Cuando este proceso termine para todas las capas la libreria **PaperJS** actualizara el HTML canvas con todos los dibujos que fueron preparados
+ 
 ![Entrega 1 - Diagrama de arquitectura 2](https://user-images.githubusercontent.com/31224430/193383845-5cc9bd53-2129-4d3d-9ba0-600cd5b3b89a.png)
 
 ### Tercer momento: comienza la reproducción
