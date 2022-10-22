@@ -14,7 +14,7 @@
 * El usuario puede **crear** un **clip de animacion** en base a varios frames de una capa
 * El usuario puede **insertar** un **clip de animacion** en una capa en un frame en particular
 
-### Creacion de clips de animación
+### Guardar animación
 * El usuario puede **persistir** su **animación** en el **local storage** [no incluye clips de animación]
 * EL usuario puede **borrar** una **animación persistida** en el **local storage**
 
