@@ -4,7 +4,11 @@
 # Nuevas funcionalidades
 
 ### Realizar animación cuadro a cuadro
-* [completar]
+* El usuario puede **mover el lienzo** con la herramienta **mano**
+* El usuario puede **exportar** su animación en un **archivo**
+* El usuario puede **importar** una animación desde un **archivo**
+* El usuario puede **tildar una opción** para agregar para **dibujar con relleno coloreado**
+* El usuario puede **pintar** sus dibujos con un **tacho de pintura**
 
 ### Creacion de clips de animación
 * El usuario puede **crear** un **clip de animacion** en base a varios frames de una capa
