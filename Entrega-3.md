@@ -21,6 +21,10 @@
 * El usuario puede **borrar** parte de un dibujo utilizando la herramienta **goma**
 * El usuario puede cambiar los **estilos del lapiz** (grosor, color, suavizado)
 * El usuario puede cambiar el **grosor** de la **goma de borrar**
+* El usuario puede **mover el lienzo** con la herramienta **mano** _(nuevo)_
+* El usuario puede **tildar una opción** para agregar para **dibujar con relleno coloreado** _(nuevo)_
+* El usuario puede **pintar** sus dibujos con un **tacho de pintura** _(nuevo)_
+
 
 
 ### Realizar animación cuadro a cuadro
@@ -46,6 +50,8 @@
 ### Guardar animación
 * El usuario puede **persistir** su **animación** en el **local storage** [no incluye clips de animación]
 * EL usuario puede **borrar** una **animación persistida** en el **local storage**
+* El usuario puede **exportar** su animación en un **archivo** _(nuevo)_
+* El usuario puede **importar** una animación desde un **archivo** _(nuevo)_
 
 ### Reproducir animación
 * El usuario puede **reproducir** la **secuencia** de cuadros dibujados
