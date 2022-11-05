@@ -3,20 +3,14 @@
 
 # Nuevas funcionalidades
 
-### Realizar animación cuadro a cuadro
+### Dibujar
 * El usuario puede **mover el lienzo** con la herramienta **mano**
-* El usuario puede **exportar** su animación en un **archivo**
-* El usuario puede **importar** una animación desde un **archivo**
 * El usuario puede **tildar una opción** para agregar para **dibujar con relleno coloreado**
 * El usuario puede **pintar** sus dibujos con un **tacho de pintura**
 
-### Creacion de clips de animación
-* El usuario puede **crear** un **clip de animacion** en base a varios frames de una capa
-* El usuario puede **insertar** un **clip de animacion** en una capa en un frame en particular
-
 ### Guardar animación
-* El usuario puede **persistir** su **animación** en el **local storage** [no incluye clips de animación]
-* EL usuario puede **borrar** una **animación persistida** en el **local storage**
+* El usuario puede **exportar** su animación en un **archivo**
+* El usuario puede **importar** una animación desde un **archivo**
 
 # Lista completa de funcionalidades
 
