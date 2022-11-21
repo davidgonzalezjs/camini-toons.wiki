@@ -1,5 +1,7 @@
 # Casos de uso
 
+![Casos de uso - entrega 4](https://user-images.githubusercontent.com/31224430/203125036-d0e59d67-c2f8-44eb-8ffa-d2c3bdc682f0.png)
+
 
 # Nuevas funcionalidades
 
