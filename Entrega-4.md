@@ -54,7 +54,7 @@
 * El usuario puede **aplicar transformaciones sobre el eje x e y** sobre **capas de animación** _(nuevo)_
 
 ### Guardar animación
-* El usuario puede **persistir** su **animación** en el **local storage** [no incluye clips de animación]
+* El usuario puede **persistir** su **animación** en el **local storage**
 * EL usuario puede **borrar** una **animación persistida** en el **local storage**
 * El usuario puede **exportar** su animación en un **archivo**
 * El usuario puede **importar** una animación desde un **archivo**
