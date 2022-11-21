@@ -12,6 +12,7 @@
 ### Guardar animación
 * El usuario puede **exportar** su animación en un **archivo**
 * El usuario puede **importar** una animación desde un **archivo**
+* El usuario puede **persistir** su **animación** en el **local storage** [se pueden persistir clips de animación]
 
 # Lista completa de funcionalidades
 
@@ -49,7 +50,7 @@
 * El usuario puede **insertar un **clip de animacion en una capa en un frame en particular
 
 ### Guardar animación
-* El usuario puede **persistir** su **animación** en el **local storage** [no incluye clips de animación]
+* El usuario puede **persistir** su **animación** en el **local storage** [se pueden persistir clips de animación] _(nuevo)_
 * EL usuario puede **borrar** una **animación persistida** en el **local storage**
 * El usuario puede **exportar** su animación en un **archivo** _(nuevo)_
 * El usuario puede **importar** una animación desde un **archivo** _(nuevo)_
