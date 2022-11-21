@@ -44,9 +44,9 @@
 
 
 ### Creacion de clips de animación
-* El usuario puede **crear** un **clip de animacion** en base a varios frames de una capa
-* El usuario puede **insertar un **clip de animacion en una capa en un frame en particular
-* El sistema **reproduce** en modo loop los **clip de animacion** _(nuevo)_
+* El usuario puede **crear** un **clip de animación** en base a varios frames de una capa
+* El usuario puede **insertar** un **clip de animación** en una capa en un frame en particular
+* El sistema **reproduce** en modo loop los **clip de animación** _(nuevo)_
 
 ### Creación de animación cut-out
 * El usuario puede **aplicar transformaciones sobre el eje x e y** sobre **capas de animación** _(nuevo)_
